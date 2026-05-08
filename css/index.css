@@ -1,0 +1,144 @@
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #101010;
+            color: white;
+            font-family: sans-serif;
+        }
+
+        .hero {
+            height: 90vh;
+            background: linear-gradient(to right, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.1)), url('../assets/banner.jpg') center/cover;
+            padding: 20px 50px;
+        }
+
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 80px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: #a52a2a;
+        }
+
+        .navIcons i {
+            margin-left: 20px;
+            cursor: pointer;
+        }
+
+        .heroContent {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 50px;
+        }
+
+        .heroText {
+            max-width: 500px;
+        }
+
+        .heroText h1 {
+            font-size: 60px;
+            margin-bottom: 20px;
+        }
+
+        .heroText p {
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+
+        .heroPoster img {
+            width: 300px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+        }
+
+        .heroBtn {
+            display: flex;
+            gap: 20px;
+        }
+
+        .heroBtn button {
+            padding: 12px 30px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: background 0.3s;
+        }
+
+        .btnWatch {
+            background-color: #a52a2a;
+            color: white;
+        }
+
+        .btnWatch:hover {
+            background-color: #8b0000;
+        }
+
+        .btnInfo {
+            background-color: rgba(255, 255, 255, 0.3);
+            color: white;
+        }
+
+        .btnInfo:hover {
+            background-color: rgba(255, 255, 255, 0.5);
+        }
+
+        .content {
+            padding: 40px 50px;
+        }
+
+        .movieSection {
+            margin-bottom: 40px;
+        }
+
+        .movieSection h2 {
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        .movieGrid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .movieCard {
+            display: block;
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .movieCard img {
+            width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease;
+        }
+
+        .movieCard img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.5);
+        }
+
+        .movieCard h3 {
+            margin-top: 10px;
+            font-size: 18px;
+            text-align: center;
+        }

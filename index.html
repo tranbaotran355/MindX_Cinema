@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cinema</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./css/index.css">
+</head>
+
+<body>
+    <header class="hero">
+        <nav class="navbar">
+            <div class="logo">Mind<span>X</span> Cinema</div>
+            <div class="navIcons">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-solid fa-user"></i>
+            </div>
+        </nav>
+        <div class="heroContent">
+            <div class="heroText">
+                <h1>Space Cadet</h1>
+                <p>Tiffany "Rex" Simpson has always dreamed of going to space, and her "doctored" application lands her
+                    in NASA's ultra-competitive astronaut training program. In over her head, can this Florida girl rely
+                    on her quick wits, moxie and determination..</p>
+            </div>
+            <div class="heroPoster">
+                <img src="./assets/film1.jpg" alt="Movie Poster">
+            </div>
+        </div>
+        <div class="heroBtn">
+            <button class="btnWatch">
+                <i class="fa-solid fa-play"></i> Watch Now
+            </button>
+            <button class="btnInfo">
+                <i class="fa-solid fa-info-circle"></i> View Info
+            </button>
+        </div>
+    </header>
+    <main class="content">
+        <section class="movieSection">
+            <h2>Top Rated Movies</h2>
+            <div class="movieGrid" id="top-rated">
+            </div>
+        </section>
+        <section class="movieSection">
+            <h2>Popular Movies</h2>
+            <div class="movieGrid" id="popular">
+            </div>
+        </section>
+        <section class="movieSection">
+            <h2>Upcoming Movies</h2>
+            <div class="movieGrid" id="upcoming">
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 MindX Cinema. All rights reserved.</p>
+    </footer>
+    <script type="module" src="./js/index.js"></script>
+</body>
+
+</html>

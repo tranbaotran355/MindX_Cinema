@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(circle at top, rgba(255, 255, 255, 0.05), transparent 25%),
+        linear-gradient(180deg, #111111 0%, #080808 70%, #050505 100%);
+    color: #ffffff;
+}
+
+header {
+    padding: 24px 32px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 auto;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.logo span {
+    color: #ff3b3b;
+}
+
+.navIcons {
+    display: flex;
+    gap: 20px;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 18px;
+}
+
+.mainContent {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: calc(100vh - 164px);
+    padding: 0 24px;
+}
+
+.searchContain {
+    max-width: 760px;
+    width: 100%;
+    text-align: center;
+}
+
+.searchHeader h1 {
+    font-size: 40px;
+    line-height: 1.05;
+    margin-bottom: 32px;
+    letter-spacing: -0.03em;
+}
+
+.searchBox {
+    display: inline-flex;
+    align-items: center;
+    width: 100%;
+    max-width: 560px;
+    gap: 16px;
+    padding: 18px 24px;
+    margin: 0 auto;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: rgba(255, 255, 255, 0.04);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+    transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.searchBox:hover {
+    background: rgba(255, 255, 255, 0.08);
+    transform: translateY(-2px);
+}
+
+.searchBox i {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 18px;
+}
+
+.searchBox input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #fff;
+    font-size: 1rem;
+    min-height: 24px;
+}
+
+.searchBox input::placeholder {
+    color: rgba(255, 255, 255, 0.55);
+}
+
+.footer {
+    padding: 20px 24px;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 0.95rem;
+}
+
+@media (max-width: 640px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+
+    .searchBox {
+        max-width: 100%;
+        padding: 16px 18px;
+    }
+
+    .searchHeader h1 {
+        font-size: 2.2rem;
+    }
+}
